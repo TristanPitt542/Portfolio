@@ -1,347 +1,597 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tristan Pitt Portfolio</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111014">
+  <meta name="description" content="Tristan Pitt — Software Engineer and Game Developer.">
+  <title>Tristan Pitt — Portfolio</title>
 
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <body>
-    <!-- Top Menu Bar -->
-    <div id="top-menu">
-      <a class="logo">Tristan Pitt</a>
-      <a class="logo" >Portfolio</a>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-      <div class="top-menu-links">
-        <a href="https://github.com/TristanPitt542" target="_blank">
-          <img src="./assets/Pictures/Github_Icon.png" class="icon" alt="GitHub" />
-          <span>GitHub</span>
-        </a>
-        <a href="https://www.linkedin.com/in/tristan-pitt" target="_blank">
-          <img src="./assets/Pictures/Linkedin_Icon.png" class="icon" alt="LinkedIn" />
-          <span>LinkedIn</span>
-        </a>
-        <a href="mailto:TristanPitt01@gmail.com">
-          <img src="./assets/Pictures/email.png" class="icon" alt="Email" />
-          <span>Email</span>
-        </a>
-        <a href="./assets/TristanPitt_CV_Dev_2026.docx">
-          <img src="./assets/Pictures/CV_Icon.png" class="icon" alt="CV" />
-          <span>CV</span>
+<body>
+  <div class="page-noise"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home">TP<span>.</span></a>
+
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#leetcode">LeetCode</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="social-link" href="https://github.com/TristanPitt542" target="_blank">GitHub ↗</a>
+      <a class="contact-pill" href="mailto:TristanPitt01@gmail.com">Let's talk ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          SOFTWARE ENGINEERING <i>×</i> GAME DEVELOPMENT
+        </p>
+
+        <h1>
+          Building things<br>
+          that <span class="gradient-word">work</span><br>
+          and <span class="outline-word">feel alive.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm Tristan — a programmer driven by technical curiosity
+          and creative experimentation. I enjoy solving engineering
+          problems, building systems in C++, and bringing interactive
+          ideas to life.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-bright" href="#work">
+            Explore my work <span>↓</span>
+          </a>
+          <a class="text-button"
+             href="./assets/Tristan Pitt - C++ Systems & Software Engineer CV.pdf"
+             target="_blank">
+            View CV ↗
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>BASED IN HUNGARY</span>
+          <span>AVAILABLE FOR OPPORTUNITIES</span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sphere"></div>
+        <div class="art-ring"></div>
+        <div class="art-label label-top">C++ / SYSTEMS</div>
+        <div class="art-label label-bottom">CREATIVE CODE — 2026</div>
+        <div class="art-cross">✳</div>
+      </div>
+
+      <div class="hero-index">
+        <span>01</span>
+        <span>SCROLL TO EXPLORE</span>
+        <span>↓</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="work-section section-shell" id="work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED PROJECTS / 2023—2026</p>
+          <h2>Things I've <span>made.</span></h2>
+        </div>
+        <p class="heading-note">
+          A mix of software engineering, systems thinking
+          and interactive experiences.
+        </p>
+      </div>
+
+      <!-- SOFTWARE ENGINEERING -->
+      <div class="category-bar">
+        <span class="category-label">01 / SOFTWARE ENGINEERING</span>
+        <span class="category-count">SYSTEMS · APPLICATIONS · C++</span>
+      </div>
+
+      <div class="project-grid software-grid">
+
+        <!-- FUVARMANAGER -->
+        <article class="project-card project-featured">
+          <a class="project-visual visual-freight"
+             href="https://github.com/TristanPitt542/FuvarManager"
+             target="_blank">
+            <div class="visual-grid"></div>
+            <div class="freight-route">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="freight-box">FM<span>↗</span></div>
+            <div class="visual-caption">FREIGHT MANAGEMENT SYSTEM</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>01 / FEATURED</span>
+              <span>IN DEVELOPMENT</span>
+            </div>
+            <h3>FuvarManager</h3>
+            <p>
+              A C++ freight-management application focused on
+              structured domain models, contacts, locations
+              and order workflows.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>CMake</span><span>OOP</span>
+            </div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/FuvarManager"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- NETSIMX -->
+        <article class="project-card">
+          <a class="project-visual visual-network"
+             href="https://github.com/TristanPitt542/NetSimX"
+             target="_blank">
+            <div class="network-lines"></div>
+            <div class="network-node n1"></div>
+            <div class="network-node n2"></div>
+            <div class="network-node n3"></div>
+            <div class="network-node n4"></div>
+            <div class="network-node n5"></div>
+            <div class="visual-caption">NETWORK SIMULATION / TELEMETRY</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>02 / SYSTEMS</span>
+              <span>NETWORKING</span>
+            </div>
+            <h3>NetSimX</h3>
+            <p>
+              A networking-focused project exploring communication,
+              concurrency and performance visibility.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>Networking</span><span>Concurrency</span>
+            </div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/NetSimX"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- PHONEBOOK -->
+        <article class="project-card">
+          <a class="project-visual visual-phonebook"
+             href="https://github.com/TristanPitt542/Phonebook-Application"
+             target="_blank">
+            <div class="phone-window">
+              <div class="phone-top"><i></i><i></i><i></i></div>
+              <div class="phone-row">
+                <b>JD</b>
+                <span>James Davis<small>+1 555 0134</small></span>
+                <em>•••</em>
+              </div>
+              <div class="phone-row">
+                <b class="pink">AM</b>
+                <span>Alex Morgan<small>+1 555 0182</small></span>
+                <em>•••</em>
+              </div>
+              <div class="phone-row">
+                <b class="yellow">SK</b>
+                <span>Sam Kim<small>+1 555 0119</small></span>
+                <em>•••</em>
+              </div>
+            </div>
+            <div class="visual-caption">CONTACTS / SEARCH / ORGANISATION</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>03 / APPLICATION</span>
+              <span>DATA MANAGEMENT</span>
+            </div>
+            <h3>Phonebook Application</h3>
+            <p>
+              A contact-management application centred on storing,
+              organising and finding personal contact information.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>Application</span>
+            </div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/Phonebook-Application"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- GAINZ -->
+        <article class="project-card">
+          <a class="project-visual visual-gainz"
+             href="https://github.com/TristanPitt542/Gainz"
+             target="_blank">
+            <div class="gainz-word">GAINZ<span>+</span></div>
+            <div class="gainz-bars">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="visual-caption">TRACK · IMPROVE · REPEAT</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>04 / APPLICATION</span>
+              <span>PERSONAL PROJECT</span>
+            </div>
+            <h3>Gainz</h3>
+            <p>
+              A personal project in the fitness and progress-tracking
+              space. Explore the repository for implementation details.
+            </p>
+            <div class="tag-row"><span>GitHub Project</span></div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/Gainz"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- TIC TAC TOE -->
+        <article class="project-card">
+          <a class="project-visual visual-tictactoe"
+             href="https://github.com/TristanPitt542/TicTacToe"
+             target="_blank">
+            <div class="tic-grid">
+              <i>×</i><i></i><i>○</i>
+              <i></i><i>×</i><i></i>
+              <i>○</i><i></i><i>×</i>
+            </div>
+            <div class="visual-caption">STATE-DRIVEN GAME ENGINE</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>05 / LOGIC</span>
+              <span>GAME SYSTEMS</span>
+            </div>
+            <h3>Tic Tac Toe</h3>
+            <p>
+              A state-driven C++ game with an expandable grid,
+              polymorphism-based UI menus and careful memory management.
+            </p>
+            <div class="tag-row"><span>C++</span><span>SFML</span></div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/TicTacToe"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- GAME OF LIFE -->
+        <article class="project-card">
+          <a class="project-visual visual-life"
+             href="https://github.com/TristanPitt542/Game-Of-Life"
+             target="_blank">
+            <div class="life-cells"></div>
+            <div class="life-title">LIFE<span> / 001</span></div>
+            <div class="visual-caption">CELLULAR AUTOMATA SIMULATION</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>06 / SIMULATION</span>
+              <span>ALGORITHMS</span>
+            </div>
+            <h3>Game of Life</h3>
+            <p>
+              A visual implementation of Conway's cellular automaton
+              with efficient grid updating.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>SFML</span><span>SDL</span>
+            </div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/Game-Of-Life"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+        <!-- SPHERE COLLISION -->
+        <article class="project-card">
+          <a class="project-visual visual-physics"
+             href="https://github.com/TristanPitt542/Sphere-Collision"
+             target="_blank">
+            <div class="physics-ball ball-a"></div>
+            <div class="physics-ball ball-b"></div>
+            <div class="physics-ball ball-c"></div>
+            <div class="visual-caption">COLLISION DETECTION / IMPULSE RESOLUTION</div>
+            <span class="visual-open">↗</span>
+          </a>
+
+          <div class="project-details">
+            <div class="project-topline">
+              <span>07 / PHYSICS</span>
+              <span>SIMULATION</span>
+            </div>
+            <h3>Sphere Collision</h3>
+            <p>
+              A C++ physics simulation demonstrating sphere
+              collision detection and impulse resolution.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>Physics</span><span>Math</span>
+            </div>
+            <a class="project-link"
+               href="https://github.com/TristanPitt542/Sphere-Collision"
+               target="_blank">
+              View repository <b>↗</b>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- GAME DEVELOPMENT -->
+      <div class="category-bar game-category">
+        <span class="category-label">02 / GAME DEVELOPMENT</span>
+        <span class="category-count">WORLDS · GAMEPLAY · REAL-TIME SYSTEMS</span>
+      </div>
+
+      <div class="game-grid">
+
+        <article class="game-card">
+          <a href="https://github.com/TristanPitt542/PWG"
+             target="_blank" class="game-image">
+            <video
+              src="https://github.com/user-attachments/assets/19d1f090-46d0-4a4e-95e9-368513857985"
+              autoplay loop muted playsinline></video>
+            <span class="game-number">01</span>
+            <span class="game-arrow">↗</span>
+            <span class="game-image-title">PROCEDURAL<br>WORLD GENERATION</span>
+          </a>
+
+          <div class="game-info">
+            <h3>Procedural World Generation</h3>
+            <p>
+              Runtime procedural environments built natively in C++
+              for Unreal Engine, using multithreaded geometry
+              generation and mathematical noise functions.
+            </p>
+            <div class="tag-row">
+              <span>C++</span><span>Unreal Engine</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <a href="https://www.youtube.com/watch?v=KWB7oRNPrx8"
+             target="_blank" class="game-image">
+            <img
+              src="https://img.youtube.com/vi/KWB7oRNPrx8/maxresdefault.jpg"
+              alt="Journeyman gameplay preview">
+            <span class="game-number">02</span>
+            <span class="game-arrow">↗</span>
+            <span class="game-image-title">JOURNEYMAN</span>
+          </a>
+
+          <div class="game-info">
+            <h3>Journeyman</h3>
+            <p>
+              A Tunic-inspired action-adventure vertical slice
+              featuring exploration, combat and environmental interaction.
+            </p>
+            <div class="tag-row">
+              <span>Unreal Engine</span><span>Blueprints</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <a href="https://tranzfuser.com/"
+             target="_blank" class="game-image">
+            <img
+              src="https://tranzfuser.com/wp-content/uploads/2023/06/Northrak_TeamLogo.png"
+              alt="Northrak team logo">
+            <span class="game-number">03</span>
+            <span class="game-arrow">↗</span>
+            <span class="game-image-title">NORTHRAK<br><small>TEAM PROJECT</small></span>
+          </a>
+
+          <div class="game-info">
+            <h3>Northrak — Team Project</h3>
+            <p>
+              Team game project involving gameplay systems,
+              UI frameworks, performance profiling and iterative
+              design refinement in Unreal Engine.
+            </p>
+            <div class="tag-row">
+              <span>Unreal Engine</span><span>Team Development</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LEETCODE -->
+    <section class="leetcode-section section-shell" id="leetcode">
+      <div class="leetcode-intro">
+        <p class="eyebrow">PROBLEM SOLVING / CONSISTENCY</p>
+        <h2>Logic is a<br><span>daily practice.</span></h2>
+        <p>
+          Keeping my problem-solving skills sharp through
+          algorithmic challenges and data-structure exercises.
+        </p>
+        <a href="https://leetcode.com/Dazagi542/"
+           target="_blank" class="text-button">
+          Open LeetCode profile ↗
         </a>
       </div>
-    </div>
 
-    <main>
-
-      <!-- Profile + LeetCode Section -->
-      <section id="profile-leetcode" class="section-wrapper">
-        <div class="profile-container">
-          <!-- LEFT SIDE: PROFILE PICTURE -->
-          <img src="./assets/Pictures/ProfileMe.png" alt="Tristan Pitt profile picture" class="profile-pic" />
-
-          <!-- MIDDLE: ABOUT TEXT -->
-          <p class="about-text">
-            I'm a programmer driven by technical curiosity and creative experimentation. Whether I’m diving into complex programming problems or pushing technical boundaries in game jams, I focus on mastering new engines and building versatile projects that challenge the status quo.
-          </p>
-
-          <!-- RIGHT SIDE: LEETCODE -->
-          <div class="leetcode-right">
-            <div id="leetcode-card">
-              <h2 class="section-title">LeetCode Statistics</h2>
-              <div id="leetcode-header">
-                <img src="https://leetcode.com/static/images/LeetCode_logo.png" alt="LeetCode Logo" />
-                <h3 id="lc-username">Loading...</h3>
-              </div>
-
-              <div id="leetcode-data" class="hidden">
-                <p><strong>Total Solved:</strong> <span id="lc-total"></span></p>
-                <p><strong>Easy:</strong> <span id="lc-easy"></span></p>
-                <p><strong>Medium:</strong> <span id="lc-medium"></span></p>
-                <p><strong>Hard:</strong> <span id="lc-hard"></span></p>
-                <p><strong>Ranking:</strong> <span id="lc-rank"></span></p>
-              </div>
-
-              <button id="leetcode-button" class="hidden" onclick="window.open('https://leetcode.com/Dazagi542/', '_blank')">
-                View Full Profile
-              </button>
+      <div id="leetcode-card" class="leetcode-card">
+        <div class="leetcode-card-head">
+          <div class="leetcode-brand">
+            <img src="https://leetcode.com/static/images/LeetCode_logo.png"
+                 alt="LeetCode">
+            <div>
+              <span>LEETCODE PROFILE</span>
+              <h3 id="lc-username">Dazagi542</h3>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- Projects -->
-      <section id="projects">
-        <h1 class="title">My Projects</h1>
-
-        <div class="projects-container">
-          
-          <!-- Project TIC TAC TOE -->
-          <div class="project-item">
-              <div class="project-media">
-                <img src="https://github.com/user-attachments/assets/29662421-ec5a-42b5-8308-8df33469ab17" alt="Tic Tac Toe Gameplay" />
-              </div>
-            <div class="project-info">
-              <h2>TIC TAC TOE</h2>
-              <p class="project-description">
-                Tic-Tac-Toe (SFML & C++) A dynamic, state-driven Tic-Tac-Toe game engine built in C++ using the SFML framework. It features an expandable grid system, polymorphism-based UI menus, and safe memory management tracking.
-              </p>
-              <div class="project-tech">
-                <span>C++</span><span>SFML</span><span>Visual Studio</span>
-              </div>
-              <button class="github-btn" onclick="location.href='https://github.com/TristanPitt542/TicTacToe'">
-                <img src="./assets/Pictures/Github_Icon.png" class="github-icon" />
-              </button>
-            </div>
-          </div>
-          
-          <!-- Project PWG -->
-          <div class="project-item">
-            <div class="project-media">
-              <video src="https://github.com/user-attachments/assets/19d1f090-46d0-4a4e-95e9-368513857985" autoplay loop muted playsinline></video>
-            </div>
-            <div class="project-info">
-              <h2>Procedural World Generation</h2>
-              <p class="project-description">
-                This project is a high-performance Runtime Procedural World Generation system developed natively in C++ for Unreal Engine. Designed for scalability and speed, it leverages multi-threaded geometry generation and mathematical noise functions to create infinite, seed-based environments without the overhead of pre-baked assets.
-              </p>
-              <div class="project-tech">
-                <span>C++</span><span>Unreal Engine</span><span>Visual Studio</span>
-              </div>
-              <button class="github-btn" onclick="location.href='https://github.com/TristanPitt542/PWG'">
-                <img src="./assets/Pictures/Github_Icon.png" class="github-icon" />
-              </button>
-            </div>
-          </div>
-
-          <!-- Project GameOfLife -->
-          <div class="project-item">
-            <div class="project-media">
-              <img src="https://github.com/user-attachments/assets/aa0f2539-9209-4a47-889b-28ce25262cc2" autoplay loop muted playsinline></img>
-            </div>
-            <div class="project-info">
-              <h2>Game of Life</h2>
-              <p class="project-description">
-                A visual implementation of Conway's Game of Life simulating cellular automata with efficient grid updating.
-              </p>
-              <div class="project-tech">
-                <span>C++</span><span>SFML</span><span>SDL</span><span>Simulation Logic</span>
-              </div>
-              <button class="github-btn" onclick="location.href='https://github.com/TristanPitt542/Game-Of-Life'">
-                <img src="./assets/Pictures/Github_Icon.png" class="github-icon" />
-              </button>
-            </div>
-          </div>
-
-          <!-- Project Journeyman -->
-          <div class="project-item">
-            <div class="project-media">
-                <iframe 
-                    src="https://www.youtube.com/embed/KWB7oRNPrx8?autoplay=1&mute=1&loop=1&playlist=KWB7oRNPrx8">
-                </iframe>
-            </div>
-            <div class="project-info">
-              <h2>Journeyman</h2>
-              <p class="project-description">
-                This project is a vertical slice of a Tunic-style action-adventure game, developed as part of the Journeyman group project.
-                The goal was to create a playable prototype that demonstrates core gameplay mechanics including exploration, combat, and environmental interaction.
-              </p>
-              <div class="project-tech">
-                <span>Unreal Engine</span><span>Blueprints</span>
-              </div>
-              <button class="github-btn" onclick="location.href='https://github.com/TristanPitt542/Journeyman'">
-                <img src="./assets/Pictures/Github_Icon.png" class="github-icon" />
-              </button>
-            </div>
-          </div>
-
-          <!-- Project Northrak -->
-          <div class="project-item">
-            <div class="project-media">
-              <img src="https://tranzfuser.com/wp-content/uploads/2023/06/Northrak_TeamLogo.png"></img>
-            </div>
-            <div class="project-info">
-              <h2>Unannounced Title - Northrak</h2>
-              <p class="project-description">
-                Architected core gameplay systems in Unreal Engine, managing the full lifecycle from prototype to final production. 
-                Engineered responsive UI frameworks and player interfaces to enhance front-end user experience. 
-                Optimized cross-platform performance via profiling, balancing high visual fidelity with technical constraints. 
-                Collaborated cross-functionally to translate design concepts into polished, end-to-end technical solutions. 
-                Refined gameplay mechanics through iterative balancing and fine-tuning to maximize player engagement. 
-              </p>
-              <div class="project-tech">
-                <span>Unreal Engine</span><span>Trello</span><span>Atlassian</span><span>Github</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project SphereCollision -->
-          <div class="project-item">
-            <div class="project-media">
-              <video src="./assets/Videos/SphereCollision_gif.mp4" autoplay loop muted playsinline></video>
-            </div>
-            <div class="project-info">
-              <h2>Physics Simulation</h2>
-              <p class="project-description">
-                A sphere collision physics simulation demonstrating impulse resolution and collision detection.
-              </p>
-              <div class="project-tech">
-                <span>C++</span><span>Math</span><span>Physics Engine Logic</span>
-              </div>
-              <button class="github-btn" onclick="location.href='https://github.com/TristanPitt542/Sphere-Collision'">
-                <img src="./assets/Pictures/Github_Icon.png" class="github-icon" />
-              </button>
-            </div>
-          </div>
-
-
-        </div>
-      </section>
-
-      <!-- Programming Languages -->
-      <section id="languages">
-        <h1 class="title">Programming Languages</h1>
-        <div class="details-container">
-          <div class="experience-details-container">
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" class="skill-logo" alt="C++ Logo" />
-              <div><h3>C++</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/C_Sharp_Icon.png" class="skill-logo" alt="C# Logo" />
-              <div><h3>C#</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" class="skill-logo" alt="Python Logo" />
-              <div><h3>Python</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" class="skill-logo" alt="JavaScript Logo" />
-              <div><h3>JavaScript</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" class="skill-logo" alt="HTML Logo" />
-              <div><h3>HTML</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" class="skill-logo" alt="CSS Logo" />
-              <div><h3>CSS</h3></div>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- Frameworks & Libraries -->
-      <section id="frameworks">
-        <h1 class="title">Framework & Libraries</h1>
-        <div class="details-container">
-          <div class="experience-details-container">
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/UE_Logo_Black_Centered.svg" class="skill-logo" alt="Unreal Engine Logo" />
-              <div><h3>Unreal Engine</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Official_unity_logo.png" class="skill-logo" alt="Unity Logo" />
-              <div><h3>Unity</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Logo_GameMaker_2022.png" class="skill-logo" style="width: 130px;filter: brightness(0) invert(1);" alt="GameMaker Logo" />
-              <div><h3>Game Maker</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Opengl-logo.svg" class="skill-logo" style="width: 130px;" alt="OpenGL Logo" />
-              <div><h3>OpenGL</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/SFML_Logo.svg" class="skill-logo" alt="SFML Logo" />
-              <div><h3>SFML</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://user-images.githubusercontent.com/18671600/113561727-69b1be00-9648-11eb-826b-df145f555ba3.png" class="skill-logo" alt="Dear ImGui Logo" />
-              <div><h3>ImGui</h3></div>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- Tools & Platforms -->
-      <section id="tools-platforms">
-        <h1 class="title">Tools & Platforms</h1>
-        <div class="details-container">
-          <div class="experience-details-container">
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg" class="skill-logo" alt="Visual Studio Logo" />
-              <div><h3>Visual Studio</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" class="skill-logo" alt="VS Code Logo" />
-              <div><h3>Visual Studio Code</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="./assets/Pictures/Github_Icon.png" class="skill-logo" alt="GitHub Logo" />
-              <div><h3>GitHub</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg" class="skill-logo" alt="Git Logo" />
-              <div><h3>Git</h3></div>
-            </article>
-
-            <article class="skill">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Cmake.svg" class="skill-logo" alt="CMake Logo" />
-              <div><h3>CMake</h3></div>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- Education -->
-      <section id="education-experience" class="section-wrapper">
-        <div class="info-card">
-          <img src="./assets/Pictures/experience.png" class="info-icon" alt="Experience Icon" />
-          <h3 class="info-title">Experience</h3>
-          <p class="info-text">3+ years<br />Games Programming & App Development</p>
+          <span class="live-mark"><i></i> PROFILE</span>
         </div>
 
-        <div class="info-card">
-          <img src="./assets/Pictures/education.png" class="info-icon" alt="Education Icon" />
-          <h3 class="info-title">Education</h3>
-          <p class="info-text">
-            B.Sc. Games Programming<br />
-            First Class Honours
-          </p>
+        <div id="leetcode-data" class="leetcode-stats">
+          <div class="lc-total">
+            <span>TOTAL SOLVED</span>
+            <strong id="lc-total">—</strong>
+            <small>problems</small>
+          </div>
+
+          <div class="lc-stat">
+            <span>EASY</span>
+            <strong id="lc-easy">—</strong>
+          </div>
+
+          <div class="lc-stat">
+            <span>MEDIUM</span>
+            <strong id="lc-medium">—</strong>
+          </div>
+
+          <div class="lc-stat">
+            <span>HARD</span>
+            <strong id="lc-hard">—</strong>
+          </div>
+
+          <div class="lc-rank">
+            <span>GLOBAL RANK</span>
+            <strong id="lc-rank">—</strong>
+          </div>
         </div>
-      </section>
-      
-      <!-- Footer -->
-      <footer>
-        <p>Copyright © 2025 Tristan Pitt. All Rights Reserved.</p>
-      </footer>
 
-    </main>
+        <div class="leetcode-card-foot">
+          <span>Statistics are populated by script.js.</span>
+          <a href="https://leetcode.com/Dazagi542/"
+             target="_blank">VIEW PROFILE ↗</a>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- SKILLS -->
+    <section class="skills-section section-shell" id="skills">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TOOLS OF THE TRADE</p>
+          <h2>My technical <span>toolkit.</span></h2>
+        </div>
+        <p class="heading-note">
+          Technologies I've used across projects, prototypes and experiments.
+        </p>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skill-group">
+          <span class="skill-label">LANGUAGES</span>
+          <div class="skill-list">
+            <b>C++</b><b>C#</b><b>Python</b>
+            <b>JavaScript</b><b>HTML</b><b>CSS</b>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">FRAMEWORKS & LIBRARIES</span>
+          <div class="skill-list">
+            <b>Unreal Engine</b><b>Unity</b><b>OpenGL</b>
+            <b>SFML</b><b>SDL</b><b>Dear ImGui</b>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">TOOLS & PLATFORMS</span>
+          <div class="skill-list">
+            <b>Visual Studio</b><b>VS Code</b>
+            <b>Git</b><b>GitHub</b><b>CMake</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section-shell" id="about">
+      <div class="about-stamp">TP<span>✳</span></div>
+
+      <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Curious by nature.<br><span>Engineer by choice.</span></h2>
+        <p>
+          I'm a programmer driven by technical curiosity and creative
+          experimentation. I enjoy understanding how things work
+          under the hood, learning new technologies, and turning
+          ideas into practical, interactive software.
+        </p>
+
+        <div class="about-links">
+          <a href="https://www.linkedin.com/in/tristan-pitt"
+             target="_blank">LinkedIn ↗</a>
+          <a href="mailto:TristanPitt01@gmail.com">Email ↗</a>
+          <a href="https://github.com/TristanPitt542"
+             target="_blank">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="about-facts">
+        <div>
+          <span>EDUCATION</span>
+          <strong>B.Sc. Games Programming</strong>
+          <small>First Class Honours</small>
+        </div>
+        <div>
+          <span>EXPERIENCE</span>
+          <strong>3+ years</strong>
+          <small>Games programming & app development</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#home">TP<span>.</span></a>
+    <span>© 2026 TRISTAN PITT</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
